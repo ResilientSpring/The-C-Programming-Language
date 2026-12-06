@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-#define nkeys 8;
+#define nkeys 8
 
 struct key {
 
