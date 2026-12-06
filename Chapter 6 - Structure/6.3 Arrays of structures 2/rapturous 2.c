@@ -8,3 +8,7 @@ struct key {
 	int count;
 
 } keytab[nkeys];
+
+
+struct key keytab2[nkeys];
+
