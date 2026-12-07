@@ -29,10 +29,6 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "6.2 Structures and Function
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "6.2 Structures and Functions 5", "6.2 Structures and Functions 5\6.2 Structures and Functions 5.vcxproj", "{F4967739-B70A-4D74-80D0-204464526BD8}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "6.3 Arrays of Structures", "6.3 Arrays of Structures\6.3 Arrays of Structures.vcxproj", "{32898BE8-B53A-4FBA-B441-10C83E75AD6B}"
-EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "6.3 Arrays of structures 2", "6.3 Arrays of structures 2\6.3 Arrays of structures 2.vcxproj", "{F709524A-AEE4-4C8C-8348-656FD30FB7FC}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -145,22 +141,6 @@ Global
 		{F4967739-B70A-4D74-80D0-204464526BD8}.Release|x64.Build.0 = Release|x64
 		{F4967739-B70A-4D74-80D0-204464526BD8}.Release|x86.ActiveCfg = Release|Win32
 		{F4967739-B70A-4D74-80D0-204464526BD8}.Release|x86.Build.0 = Release|Win32
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Debug|x64.ActiveCfg = Debug|x64
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Debug|x64.Build.0 = Debug|x64
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Debug|x86.ActiveCfg = Debug|Win32
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Debug|x86.Build.0 = Debug|Win32
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Release|x64.ActiveCfg = Release|x64
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Release|x64.Build.0 = Release|x64
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Release|x86.ActiveCfg = Release|Win32
-		{32898BE8-B53A-4FBA-B441-10C83E75AD6B}.Release|x86.Build.0 = Release|Win32
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Debug|x64.ActiveCfg = Debug|x64
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Debug|x64.Build.0 = Debug|x64
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Debug|x86.ActiveCfg = Debug|Win32
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Debug|x86.Build.0 = Debug|Win32
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Release|x64.ActiveCfg = Release|x64
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Release|x64.Build.0 = Release|x64
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Release|x86.ActiveCfg = Release|Win32
-		{F709524A-AEE4-4C8C-8348-656FD30FB7FC}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
